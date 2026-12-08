@@ -1,0 +1,8 @@
+{
+  "name": "Vakyam — Telugu Bible Quiz",
+  "description": "An interactive Telugu Bible chapter-by-chapter quiz and scripture reference review companion across all 66 books.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

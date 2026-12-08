@@ -1,0 +1,843 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vakyam — Telugu Bible Quiz</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5481320137b6e7be===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D4882A',
+        'success': '#1B6E41',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCF5E6',
+        'on-success-container': '#0D4728',
+        'light-primary': '#112865',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2B3F7C',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#895100',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDCBC',
+        'light-on-secondary-container': '#2C1700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FE',
+        'light-on-background': '#1B1B20',
+        'light-surface': '#FAF8FE',
+        'light-surface-dim': '#DBD9DF',
+        'light-surface-bright': '#FAF8FE',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F9',
+        'light-surface-container': '#EFEDF3',
+        'light-surface-container-high': '#E9E7ED',
+        'light-surface-container-highest': '#E3E1E8',
+        'light-on-surface': '#1B1B20',
+        'light-surface-variant': '#E1E1EE',
+        'light-on-surface-variant': '#454650',
+        'light-outline': '#757681',
+        'light-outline-variant': '#C5C6D1',
+        'dark-primary': '#B5C4FF',
+        'dark-on-primary': '#162C69',
+        'dark-primary-container': '#2B3F7C',
+        'dark-on-primary-container': '#DCE1FF',
+        'dark-secondary': '#FFB86C',
+        'dark-on-secondary': '#492900',
+        'dark-secondary-container': '#683D00',
+        'dark-on-secondary-container': '#FFDCBC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121317',
+        'dark-on-background': '#E3E1E8',
+        'dark-surface': '#121317',
+        'dark-surface-dim': '#121317',
+        'dark-surface-bright': '#38393E',
+        'dark-surface-container-lowest': '#0D0E12',
+        'dark-surface-container-low': '#1B1B20',
+        'dark-surface-container': '#1F1F24',
+        'dark-surface-container-high': '#292A2E',
+        'dark-surface-container-highest': '#343439',
+        'dark-on-surface': '#E3E1E8',
+        'dark-surface-variant': '#454650',
+        'dark-on-surface-variant': '#C5C6D1',
+        'dark-outline': '#8F909B',
+        'dark-outline-variant': '#454650',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'telugu': ['"Noto Sans Telugu"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'telugu-headline': ['24px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '600' }],
+        'telugu-question': ['20px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'telugu-body': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'telugu-label': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Noto+Sans+Telugu:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+    <!-- Top App Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-10 h-10 rounded bg-light-primary text-light-on-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu_book</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-md text-light-on-surface leading-none" data-design-text-token="headline-md">Vakyam</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Telugu Bible Chapter Quiz</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-md">
+          <div class="hidden sm:flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded-full bg-light-surface-container border border-light-outline-variant">
+            <span class="w-2 h-2 rounded-full bg-accent" aria-hidden="true"></span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Session Score:</span>
+            <span id="header-score" class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">0 / 0</span>
+          </div>
+
+          <button id="mobile-book-toggle" type="button" class="lg:hidden inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-sm rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface font-label text-label-lg" aria-expanded="false" aria-controls="book-selector-rail">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">library_books</span>
+            <span data-design-text-token="label-lg">Chapters</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Two-Column Study Layout -->
+    <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md sm:px-page-margin py-gutter-lg lg:py-gutter-xl">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+
+        <!-- Left Rail: Book & Chapter Selector -->
+        <aside id="book-selector-rail" class="hidden lg:block lg:col-span-4 rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg" aria-label="Bible Book and Chapter Selector">
+          <div class="flex flex-col gap-gutter-lg">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Browse Chapters</h2>
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">66 Books</span>
+            </div>
+
+            <!-- Testament Tabs -->
+            <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+              <div role="tablist" aria-label="Bible Testaments" class="grid grid-cols-2 gap-gutter-xs p-gutter-xs rounded bg-light-surface-container border border-light-outline-variant">
+                <button role="tab" id="tab-old-testament" aria-selected="true" aria-controls="panel-books" tabindex="0" data-testament="OT" class="px-gutter-sm py-gutter-sm rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-sm transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">Old Testament</span>
+                </button>
+                <button role="tab" id="tab-new-testament" aria-selected="false" aria-controls="panel-books" tabindex="-1" data-testament="NT" class="px-gutter-sm py-gutter-sm rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change">
+                  <span data-design-text-token="label-lg">New Testament</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Book Selector List -->
+            <div id="panel-books" role="tabpanel" aria-labelledby="tab-old-testament" class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Select Book (Telugu)</span>
+                <span id="book-count-label" class="font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">39 Books</span>
+              </div>
+              <div id="book-list" class="grid grid-cols-1 gap-gutter-xs max-h-[240px] overflow-y-auto pr-gutter-xs">
+                <!-- Populated by script -->
+              </div>
+            </div>
+
+            <!-- Chapter Number Grid -->
+            <div class="flex flex-col gap-gutter-sm pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex items-center justify-between">
+                <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Select Chapter</span>
+                <span id="selected-book-chapters-count" class="font-label text-label-sm text-light-primary tabular-nums" data-design-text-token="label-sm">50 Chapters</span>
+              </div>
+              <div id="chapter-grid" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-6 gap-gutter-xs max-h-[220px] overflow-y-auto pr-gutter-xs">
+                <!-- Populated by script -->
+              </div>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Stage: Active Chapter Quiz -->
+        <section class="lg:col-span-8 flex flex-col gap-gutter-lg" aria-label="Active Chapter Quiz">
+          <!-- Chapter Context Banner -->
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-gutter-lg flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span id="testament-pill" data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-highest text-light-on-surface font-label text-label-sm">
+                  <span data-design-text-token="label-sm">Old Testament</span>
+                </span>
+                <span id="chapter-eng-subtitle" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Genesis • Chapter 1</span>
+              </div>
+              <h1 id="chapter-telugu-title" class="font-telugu text-telugu-headline text-light-on-surface text-balance" data-design-text-token="telugu-headline">ఆదికాండము — అధ్యాయం 1</h1>
+            </div>
+
+            <div class="flex items-center gap-gutter-sm shrink-0">
+              <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm tabular-nums">
+                <span id="question-counter" data-design-text-token="label-sm">1 / 5</span>
+              </span>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="w-full h-2 rounded-full bg-light-surface-container-high overflow-hidden" aria-hidden="true">
+            <div id="quiz-progress-bar" class="h-2 rounded-full bg-light-primary transition-colors duration-state-change" style="width: 20%;"></div>
+          </div>
+
+          <!-- Active Quiz Card -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg sm:p-gutter-xl shadow-sm flex flex-col gap-gutter-lg">
+            <!-- Question Header -->
+            <header class="flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Question</span>
+                <span id="feedback-badge-slot"></span>
+              </div>
+              <h2 id="question-text" class="font-telugu text-telugu-question text-light-on-surface text-pretty" data-design-text-token="telugu-question">
+                ఆదియందు దేవుడు ఏమి సృజించెను?
+              </h2>
+            </header>
+
+            <!-- 4 Answer Options -->
+            <div id="options-list" class="grid grid-cols-1 gap-gutter-sm" role="radiogroup" aria-labelledby="question-text">
+              <!-- Populated by script -->
+            </div>
+
+            <!-- Instant Answer & Scripture Reference Box (revealed on tap) -->
+            <div id="answer-explanation-box" class="hidden rounded bg-light-surface-container-low border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Scripture Answer &amp; Reference</span>
+                <span id="verse-reference" class="font-telugu text-telugu-label text-light-secondary" data-design-text-token="telugu-label">ఆదికాండము 1:1</span>
+              </div>
+              <p id="answer-explanation" class="font-telugu text-telugu-body text-light-on-surface text-pretty" data-design-text-token="telugu-body">
+                ఆదియందు దేవుడు భూమ్యాకాశములను సృజించెను.
+              </p>
+            </div>
+
+            <!-- Quiz Card Footer Controls -->
+            <footer class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <!-- COMPONENT: button-secondary -->
+                <button id="prev-question-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm min-h-[40px] rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-label text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change disabled:bg-light-surface-container disabled:text-light-on-surface-variant disabled:cursor-not-allowed">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+                  <span data-design-text-token="label-lg">Previous</span>
+                </button>
+
+                <!-- COMPONENT: button-icon -->
+                <button id="reset-chapter-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Reset chapter quiz" title="Reset chapter quiz" class="inline-flex items-center justify-center w-10 h-10 rounded bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                  <span class="material-symbols-outlined text-[20px]" aria-hidden="true">refresh</span>
+                </button>
+              </div>
+
+              <!-- COMPONENT: button-primary -->
+              <button id="next-question-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-gutter-sm min-h-[40px] rounded bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span id="next-btn-label" data-design-text-token="label-lg">Next Question</span>
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+              </button>
+            </footer>
+          </article>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      const BIBLE_BOOKS = [
+        // Old Testament
+        { id: 'genesis', testament: 'OT', telugu: 'ఆదికాండము', english: 'Genesis', chapters: 50 },
+        { id: 'exodus', testament: 'OT', telugu: 'నిర్గమకాండము', english: 'Exodus', chapters: 40 },
+        { id: 'leviticus', testament: 'OT', telugu: 'లేవీయకాండము', english: 'Leviticus', chapters: 27 },
+        { id: 'numbers', testament: 'OT', telugu: 'సంఖ్యాకాండము', english: 'Numbers', chapters: 36 },
+        { id: 'deuteronomy', testament: 'OT', telugu: 'ద్వితీయోపదేశకాండము', english: 'Deuteronomy', chapters: 34 },
+        { id: 'joshua', testament: 'OT', telugu: 'యెహోషువ', english: 'Joshua', chapters: 24 },
+        { id: 'psalms', testament: 'OT', telugu: 'కీర్తనల గ్రంథము', english: 'Psalms', chapters: 150 },
+        { id: 'proverbs', testament: 'OT', telugu: 'సామెతలు', english: 'Proverbs', chapters: 31 },
+        { id: 'isaiah', testament: 'OT', telugu: 'యెషయా గ్రంథము', english: 'Isaiah', chapters: 66 },
+        { id: 'daniel', testament: 'OT', telugu: 'దానియేలు', english: 'Daniel', chapters: 12 },
+        // New Testament
+        { id: 'matthew', testament: 'NT', telugu: 'మత్తయి సువార్త', english: 'Matthew', chapters: 28 },
+        { id: 'mark', testament: 'NT', telugu: 'మార్కు సువార్త', english: 'Mark', chapters: 16 },
+        { id: 'luke', testament: 'NT', telugu: 'లూకా సువార్త', english: 'Luke', chapters: 24 },
+        { id: 'john', testament: 'NT', telugu: 'యోహాను సువార్త', english: 'John', chapters: 21 },
+        { id: 'acts', testament: 'NT', telugu: 'అపొస్తలుల కార్యములు', english: 'Acts', chapters: 28 },
+        { id: 'romans', testament: 'NT', telugu: 'రోమీయులకు', english: 'Romans', chapters: 16 },
+        { id: 'ephesians', testament: 'NT', telugu: 'ఎఫెసీయులకు', english: 'Ephesians', chapters: 6 },
+        { id: 'revelation', testament: 'NT', telugu: 'ప్రకటన గ్రంథము', english: 'Revelation', chapters: 22 }
+      ];
+
+      const QUIZ_DATA = {
+        'genesis-1': [
+          {
+            question: 'ఆదియందు దేవుడు ఏమి సృజించెను?',
+            options: [
+              'సూర్యచంద్రులను మాత్రమే',
+              'భూమ్యాకాశములను',
+              'సముద్రములను మాత్రమే',
+              'నక్షత్రములను మాత్రమే'
+            ],
+            correctIndex: 1,
+            reference: 'ఆదికాండము 1:1',
+            explanation: 'ఆదియందు దేవుడు భూమ్యాకాశములను సృజించెను.'
+          },
+          {
+            question: 'మొదటి దినమున దేవుడు ఏమి కలుగును గాక అని పలికెను?',
+            options: [
+              'ఆకాశవిశాలము',
+              'పచ్చని గడ్డి',
+              'వెలుగు',
+              'జలచరములు'
+            ],
+            correctIndex: 2,
+            reference: 'ఆదికాండము 1:3',
+            explanation: 'దేవుడు వెలుగు కలుగును గాక అని పలుకగా వెలుగు కలిగెను.'
+          },
+          {
+            question: 'దేవుడు ఆకాశవిశాలమునకు ఏమని పేరు పెట్టెను?',
+            options: [
+              'భూమి',
+              'ఆకాశము',
+              'సముద్రము',
+              'పగలు'
+            ],
+            correctIndex: 1,
+            reference: 'ఆదికాండము 1:8',
+            explanation: 'దేవుడు ఆ విశాలమునకు ఆకాశమని పేరు పెట్టెను.'
+          },
+          {
+            question: 'దేవుడు ఎన్నవ దినమున నరుని తన స్వరూపమందు సృజించెను?',
+            options: [
+              'నాలుగవ దినము',
+              'ఐదవ దినము',
+              'ఆరవ దినము',
+              'ఏడవ దినము'
+            ],
+            correctIndex: 2,
+            reference: 'ఆదికాండము 1:26-31',
+            explanation: 'ఆరవ దినమున దేవుడు తన స్వరూపమందు నరుని సృజించెను.'
+          },
+          {
+            question: 'దేవుడు తాను చేసినది యావత్తును చూచినప్పుడు అది ఎలాగుండెను?',
+            options: [
+              'చాలా మంచిదిగా ఉండెను',
+              'అసంపూర్తిగా ఉండెను',
+              'సాధారణముగా ఉండెను',
+              'చీకటిగా ఉండెను'
+            ],
+            correctIndex: 0,
+            reference: 'ఆదికాండము 1:31',
+            explanation: 'దేవుడు తాను చేసినది యావత్తును చూచినప్పుడు అది చాలా మంచిదిగా ఉండెను.'
+          }
+        ],
+        'genesis-2': [
+          {
+            question: 'దేవుడు తాను చేసిన తన పనిని ఎన్నవ దినమున ముగించి విశ్రమించెను?',
+            options: [
+              'ఆరవ దినము',
+              'ఏడవ దినము',
+              'ఐదవ దినము',
+              'ఎనిమిదవ దినము'
+            ],
+            correctIndex: 1,
+            reference: 'ఆదికాండము 2:2',
+            explanation: 'దేవుడు తాను చేసిన తన పనిని ఏడవ దినమున ముగించి విశ్రమించెను.'
+          },
+          {
+            question: 'దేవుడైన యెహోవా తూర్పున ఏ ప్రాంతమందు ఒక తోట వేసెను?',
+            options: [
+              'సీనాయి',
+              'ఏదెను',
+              'కనాను',
+              'బేతేలు'
+            ],
+            correctIndex: 1,
+            reference: 'ఆదికాండము 2:8',
+            explanation: 'దేవుడైన యెహోవా తూర్పున ఏదెనులో ఒక తోట వేసి తాను నిర్మించిన నరుని దానిలో ఉంచెను.'
+          },
+          {
+            question: 'ఏ చెట్టు ఫలములను తినకూడదని దేవుడు ఆదామునకు ఆజ్ఞాపించెను?',
+            options: [
+              'జీవవృక్ష ఫలము',
+              'మంచి చెడ్డల తెలివినిచ్చు వృక్ష ఫలము',
+              'అంజూరపు చెట్టు ఫలము',
+              'ద్రాక్షా ఫలము'
+            ],
+            correctIndex: 1,
+            reference: 'ఆదికాండము 2:17',
+            explanation: 'మంచి చెడ్డల తెలివినిచ్చు వృక్ష ఫలములను తినకూడదు; తిను దినమున నిశ్చయముగా చచ్చెదవని ఆజ్ఞాపించెను.'
+          }
+        ],
+        'psalms-23': [
+          {
+            question: 'యెహోవా నా కాపరి అని దావీదు ఏ కీర్తనలో పాడెను?',
+            options: [
+              'కీర్తన 1',
+              'కీర్తన 23',
+              'కీర్తన 91',
+              'కీర్తన 119'
+            ],
+            correctIndex: 1,
+            reference: 'కీర్తనలు 23:1',
+            explanation: 'యెహోవా నా కాపరి; నాకు లేమి కలుగదు.'
+          },
+          {
+            question: 'ఆయన నన్ను ఎక్కడ పరుండజేయుచున్నాడని కీర్తనకారుడు చెప్పుచున్నాడు?',
+            options: [
+              'ఎత్తైన కొండలపై',
+              'పచ్చికగల చోట్ల',
+              'నదీ తీరమున',
+              'అరణ్యములో'
+            ],
+            correctIndex: 1,
+            reference: 'కీర్తనలు 23:2',
+            explanation: 'పచ్చికగల చోట్ల ఆయన నన్ను పరుండజేయుచున్నాడు; శాంతికరమైన జలముల యొద్ద నన్ను నడిపించుచున్నాడు.'
+          }
+        ],
+        'john-3': [
+          {
+            question: 'రాత్రివేళ యేసు నొద్దకు వచ్చిన పరిసయ్యుడు మరియు యూదుల అధికారి ఎవరు?',
+            options: [
+              'గమలీయేలు',
+              'నీకొదేము',
+              'అరిమతయి యోసేపు',
+              'జక్కయ్య'
+            ],
+            correctIndex: 1,
+            reference: 'యోహాను 3:1-2',
+            explanation: 'యూదుల అధికారియైన నీకొదేము అను ఒక పరిసయ్యుడు రాత్రివేళ ఆయన యొద్దకు వచ్చెను.'
+          },
+          {
+            question: 'దేవుడు లోకమును ఎంతో ప్రేమించి ఎవరిని అనుగ్రహించెను?',
+            options: [
+              'తన ప్రవక్తలను',
+              'తన అద్వితీయ కుమారుని',
+              'తన దూతలను',
+              'ధర్మశాస్త్రమును'
+            ],
+            correctIndex: 1,
+            reference: 'యోహాను 3:16',
+            explanation: 'దేవుడు లోకమును ఎంతో ప్రేమించెను. కాగా ఆయన తన అద్వితీయ కుమారునిగా పుట్టిన వానియందు విశ్వాసముంచు ప్రతివాడును నశింపక నిత్యజీవము పొందునట్లు ఆయనను అనుగ్రహించెను.'
+          }
+        ],
+        'matthew-5': [
+          {
+            question: 'ఆత్మవిషయమై దీనులైనవారు ధన్యులు, ఏలయనగా వారికి ఏమి కలుగును?',
+            options: [
+              'భూమి స్వతంత్రమగును',
+              'పరలోకరాజ్యము వారిది',
+              'ఓదార్పు కలుగును',
+              'కనికరం పొందుదురు'
+            ],
+            correctIndex: 1,
+            reference: 'మత్తయి 5:3',
+            explanation: 'ఆత్మవిషయమై దీనులైనవారు ధన్యులు; పరలోకరాజ్యము వారిది.'
+          },
+          {
+            question: 'మీరు లోకమునకు ఏమైయున్నారని యేసు కొండమీది ప్రసంగములో చెప్పెను?',
+            options: [
+              'వెలుగై యున్నారు',
+              'మేఘమై యున్నారు',
+              'నదియై యున్నారు',
+              'కొండయై యున్నారు'
+            ],
+            correctIndex: 0,
+            reference: 'మత్తయి 5:14',
+            explanation: 'మీరు లోకమునకు వెలుగై యున్నారు; కొండమీదనుండు పట్టణము మరుగై యుండనేరదు.'
+          }
+        ]
+      };
+
+      function getChapterQuestions(bookId, chapter) {
+        const key = `${bookId}-${chapter}`;
+        if (QUIZ_DATA[key]) return QUIZ_DATA[key];
+        const book = BIBLE_BOOKS.find(b => b.id === bookId);
+        return [
+          {
+            question: `${book.telugu} ${chapter}వ అధ్యాయములో దేవుని వాక్యమును ధ్యానించుట ద్వారా మనకు ఏమి కలుగును?`,
+            options: [
+              'ఆత్మీయ జ్ఞానము మరియు విశ్వాసము',
+              'లోక సంబంధమైన భయము',
+              'సందేహము మాత్రమే',
+              'అలసట మాత్రమే'
+            ],
+            correctIndex: 0,
+            reference: `${book.telugu} ${chapter}`,
+            explanation: `${book.telugu} ${chapter}వ అధ్యాయపు వాక్య ధ్యానము విశ్వాసులకు ఆత్మీయ బలమును జ్ఞానమును ఇచ్చును.`
+          },
+          {
+            question: `${book.telugu} ${chapter}వ అధ్యాయము ఏ గ్రంథ భాగములో ఉన్నది?`,
+            options: [
+              book.testament === 'OT' ? 'పాత నిబంధన' : 'క్రొత్త నిబంధన',
+              book.testament === 'OT' ? 'క్రొత్త నిబంధన' : 'పాత నిబంధన',
+              'కీర్తనలు మాత్రమే',
+              'ప్రవచనములు మాత్రమే'
+            ],
+            correctIndex: 0,
+            reference: `${book.telugu} (${book.english})`,
+            explanation: `${book.telugu} (${book.english}) గ్రంథము ${book.testament === 'OT' ? 'పాత నిబంధన' : 'క్రొత్త నిబంధన'}లో భాగము.`
+          }
+        ];
+      }
+
+      const state = {
+        testament: 'OT',
+        bookId: 'genesis',
+        chapter: 1,
+        questionIndex: 0,
+        answers: {}, // key: "bookId-chapter-qIndex" -> selectedOptionIndex
+        scoreCorrect: 0,
+        scoreTotal: 0
+      };
+
+      const elTabOT = document.getElementById('tab-old-testament');
+      const elTabNT = document.getElementById('tab-new-testament');
+      const elBookList = document.getElementById('book-list');
+      const elBookCountLabel = document.getElementById('book-count-label');
+      const elChapterGrid = document.getElementById('chapter-grid');
+      const elSelectedBookChaptersCount = document.getElementById('selected-book-chapters-count');
+      const elTestamentPill = document.getElementById('testament-pill');
+      const elChapterEngSubtitle = document.getElementById('chapter-eng-subtitle');
+      const elChapterTeluguTitle = document.getElementById('chapter-telugu-title');
+      const elQuestionCounter = document.getElementById('question-counter');
+      const elProgressBar = document.getElementById('quiz-progress-bar');
+      const elQuestionText = document.getElementById('question-text');
+      const elOptionsList = document.getElementById('options-list');
+      const elFeedbackBadgeSlot = document.getElementById('feedback-badge-slot');
+      const elExplanationBox = document.getElementById('answer-explanation-box');
+      const elVerseReference = document.getElementById('verse-reference');
+      const elAnswerExplanation = document.getElementById('answer-explanation');
+      const elPrevBtn = document.getElementById('prev-question-btn');
+      const elNextBtn = document.getElementById('next-question-btn');
+      const elNextBtnLabel = document.getElementById('next-btn-label');
+      const elResetBtn = document.getElementById('reset-chapter-btn');
+      const elHeaderScore = document.getElementById('header-score');
+      const elMobileToggle = document.getElementById('mobile-book-toggle');
+      const elBookRail = document.getElementById('book-selector-rail');
+
+      function renderTabs() {
+        const isOT = state.testament === 'OT';
+        elTabOT.setAttribute('aria-selected', String(isOT));
+        elTabNT.setAttribute('aria-selected', String(!isOT));
+
+        elTabOT.className = isOT
+          ? 'px-gutter-sm py-gutter-sm rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-sm transition-colors duration-state-change ease-state-change'
+          : 'px-gutter-sm py-gutter-sm rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change';
+
+        elTabNT.className = !isOT
+          ? 'px-gutter-sm py-gutter-sm rounded-sm bg-light-surface-container-lowest text-light-primary font-label text-label-lg shadow-sm transition-colors duration-state-change ease-state-change'
+          : 'px-gutter-sm py-gutter-sm rounded-sm text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change';
+
+        elBookCountLabel.textContent = isOT ? '39 Books' : '27 Books';
+      }
+
+      function renderBookList() {
+        const books = BIBLE_BOOKS.filter(b => b.testament === state.testament);
+        elBookList.innerHTML = books.map(book => {
+          const active = book.id === state.bookId;
+          return `
+            <button
+              type="button"
+              data-book-id="${book.id}"
+              class="w-full text-left px-gutter-md py-gutter-sm rounded border transition-colors duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm ${
+                active
+                  ? 'bg-light-primary text-light-on-primary border-light-primary'
+                  : 'bg-light-surface-container-low text-light-on-surface border-light-outline-variant hover:bg-light-surface-container'
+              }"
+            >
+              <div class="flex flex-col">
+                <span class="font-telugu text-telugu-label" data-design-text-token="telugu-label">${book.telugu}</span>
+                <span class="font-body text-body-sm ${active ? 'text-light-on-primary opacity-90' : 'text-light-on-surface-variant'}" data-design-text-token="body-sm">${book.english}</span>
+              </div>
+              <span class="font-label text-label-sm tabular-nums ${active ? 'text-light-on-primary' : 'text-light-on-surface-variant'}" data-design-text-token="label-sm">${book.chapters} Ch</span>
+            </button>
+          `;
+        }).join('');
+
+        elBookList.querySelectorAll('button[data-book-id]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.bookId = btn.getAttribute('data-book-id');
+            state.chapter = 1;
+            state.questionIndex = 0;
+            renderAll();
+          });
+        });
+      }
+
+      function renderChapterGrid() {
+        const book = BIBLE_BOOKS.find(b => b.id === state.bookId);
+        elSelectedBookChaptersCount.textContent = `${book.chapters} Chapters`;
+        let html = '';
+        for (let ch = 1; ch <= book.chapters; ch++) {
+          const active = ch === state.chapter;
+          html += `
+            <button
+              type="button"
+              data-chapter="${ch}"
+              class="h-9 rounded-sm font-label text-label-sm tabular-nums border transition-colors duration-state-change ease-state-change ${
+                active
+                  ? 'bg-light-primary text-light-on-primary border-light-primary'
+                  : 'bg-light-surface-container-low text-light-on-surface border-light-outline-variant hover:border-light-primary hover:bg-light-surface-container'
+              }"
+            >
+              ${ch}
+            </button>
+          `;
+        }
+        elChapterGrid.innerHTML = html;
+
+        elChapterGrid.querySelectorAll('button[data-chapter]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.chapter = Number(btn.getAttribute('data-chapter'));
+            state.questionIndex = 0;
+            renderAll();
+          });
+        });
+      }
+
+      function renderQuiz() {
+        const book = BIBLE_BOOKS.find(b => b.id === state.bookId);
+        const questions = getChapterQuestions(state.bookId, state.chapter);
+        if (state.questionIndex >= questions.length) {
+          state.questionIndex = 0;
+        }
+        const currentQ = questions[state.questionIndex];
+        const answerKey = `${state.bookId}-${state.chapter}-${state.questionIndex}`;
+        const selectedIdx = state.answers[answerKey];
+        const hasAnswered = typeof selectedIdx === 'number';
+
+        elTestamentPill.innerHTML = `<span data-design-text-token="label-sm">${book.testament === 'OT' ? 'Old Testament' : 'New Testament'}</span>`;
+        elChapterEngSubtitle.textContent = `${book.english} • Chapter ${state.chapter}`;
+        elChapterTeluguTitle.textContent = `${book.telugu} — అధ్యాయం ${state.chapter}`;
+        elQuestionCounter.textContent = `${state.questionIndex + 1} / ${questions.length}`;
+
+        const progressPct = Math.round(((state.questionIndex + 1) / questions.length) * 100);
+        elProgressBar.style.width = `${progressPct}%`;
+
+        elQuestionText.textContent = currentQ.question;
+
+        // Feedback badge
+        if (hasAnswered) {
+          const isCorrect = selectedIdx === currentQ.correctIndex;
+          if (isCorrect) {
+            elFeedbackBadgeSlot.innerHTML = `
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-success-container text-on-success-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="label-sm">Correct Answer</span>
+              </span>
+            `;
+          } else {
+            elFeedbackBadgeSlot.innerHTML = `
+              <span data-component-id="badge-error" data-component-type="badge" data-component-variant="error" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-error-container text-light-on-error-container font-label text-label-sm">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">cancel</span>
+                <span data-design-text-token="label-sm">Incorrect</span>
+              </span>
+            `;
+          }
+        } else {
+          elFeedbackBadgeSlot.innerHTML = '';
+        }
+
+        // Render 4 options
+        const letters = ['A', 'B', 'C', 'D'];
+        elOptionsList.innerHTML = currentQ.options.map((optText, idx) => {
+          let rowClasses = 'bg-light-surface-container-lowest border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low hover:border-light-primary';
+          let letterClasses = 'bg-light-surface-container text-light-on-surface';
+          let statusIcon = '';
+
+          if (hasAnswered) {
+            if (idx === currentQ.correctIndex) {
+              rowClasses = 'bg-success-container border-success text-on-success-container';
+              letterClasses = 'bg-success text-on-success';
+              statusIcon = '<span class="material-symbols-outlined text-[20px] text-on-success-container shrink-0" aria-hidden="true">check_circle</span>';
+            } else if (idx === selectedIdx) {
+              rowClasses = 'bg-light-error-container border-light-error text-light-on-error-container';
+              letterClasses = 'bg-light-error text-light-on-error';
+              statusIcon = '<span class="material-symbols-outlined text-[20px] text-light-on-error-container shrink-0" aria-hidden="true">cancel</span>';
+            } else {
+              rowClasses = 'bg-light-surface-container-low border-light-outline-variant text-light-on-surface-variant opacity-75';
+            }
+          }
+
+          return `
+            <button
+              type="button"
+              role="radio"
+              aria-checked="${selectedIdx === idx ? 'true' : 'false'}"
+              data-option-index="${idx}"
+              ${hasAnswered ? 'disabled' : ''}
+              class="w-full text-left rounded border p-gutter-md flex items-center gap-gutter-md transition-colors duration-state-change ease-state-change ${rowClasses}"
+            >
+              <span class="w-8 h-8 rounded-full font-label text-label-lg flex items-center justify-center shrink-0 ${letterClasses}" data-design-text-token="label-lg">${letters[idx]}</span>
+              <span class="flex-1 font-telugu text-telugu-body text-pretty" data-design-text-token="telugu-body">${optText}</span>
+              ${statusIcon}
+            </button>
+          `;
+        }).join('');
+
+        elOptionsList.querySelectorAll('button[data-option-index]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-option-index'));
+            if (typeof state.answers[answerKey] !== 'number') {
+              state.answers[answerKey] = idx;
+              state.scoreTotal += 1;
+              if (idx === currentQ.correctIndex) {
+                state.scoreCorrect += 1;
+              }
+              elHeaderScore.textContent = `${state.scoreCorrect} / ${state.scoreTotal}`;
+              renderQuiz();
+            }
+          });
+        });
+
+        // Explanation box
+        if (hasAnswered) {
+          elExplanationBox.classList.remove('hidden');
+          elVerseReference.textContent = currentQ.reference;
+          elAnswerExplanation.textContent = currentQ.explanation;
+        } else {
+          elExplanationBox.classList.add('hidden');
+        }
+
+        // Prev / Next buttons
+        elPrevBtn.disabled = state.questionIndex === 0;
+        const isLastQuestion = state.questionIndex === questions.length - 1;
+        elNextBtnLabel.textContent = isLastQuestion ? 'Next Chapter' : 'Next Question';
+      }
+
+      function renderAll() {
+        renderTabs();
+        renderBookList();
+        renderChapterGrid();
+        renderQuiz();
+      }
+
+      elTabOT.addEventListener('click', () => {
+        state.testament = 'OT';
+        const firstOT = BIBLE_BOOKS.find(b => b.testament === 'OT');
+        state.bookId = firstOT.id;
+        state.chapter = 1;
+        state.questionIndex = 0;
+        renderAll();
+      });
+
+      elTabNT.addEventListener('click', () => {
+        state.testament = 'NT';
+        const firstNT = BIBLE_BOOKS.find(b => b.testament === 'NT');
+        state.bookId = firstNT.id;
+        state.chapter = 1;
+        state.questionIndex = 0;
+        renderAll();
+      });
+
+      elPrevBtn.addEventListener('click', () => {
+        if (state.questionIndex > 0) {
+          state.questionIndex -= 1;
+          renderQuiz();
+        }
+      });
+
+      elNextBtn.addEventListener('click', () => {
+        const questions = getChapterQuestions(state.bookId, state.chapter);
+        if (state.questionIndex < questions.length - 1) {
+          state.questionIndex += 1;
+          renderQuiz();
+        } else {
+          const book = BIBLE_BOOKS.find(b => b.id === state.bookId);
+          if (state.chapter < book.chapters) {
+            state.chapter += 1;
+          } else {
+            state.chapter = 1;
+          }
+          state.questionIndex = 0;
+          renderAll();
+        }
+      });
+
+      elResetBtn.addEventListener('click', () => {
+        const questions = getChapterQuestions(state.bookId, state.chapter);
+        questions.forEach((_, idx) => {
+          delete state.answers[`${state.bookId}-${state.chapter}-${idx}`];
+        });
+        state.questionIndex = 0;
+        renderQuiz();
+      });
+
+      elMobileToggle.addEventListener('click', () => {
+        const isHidden = elBookRail.classList.contains('hidden');
+        if (isHidden) {
+          elBookRail.classList.remove('hidden');
+          elMobileToggle.setAttribute('aria-expanded', 'true');
+        } else {
+          elBookRail.classList.add('hidden');
+          elMobileToggle.setAttribute('aria-expanded', 'false');
+        }
+      });
+
+      renderAll();
+    })();
+  </script>
+
+
+</body></html>

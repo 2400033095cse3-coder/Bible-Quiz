@@ -1,0 +1,81 @@
+export type Testament = 'OT' | 'NT';
+
+export interface BibleBook {
+  id: string;
+  testament: Testament;
+  telugu: string;
+  english: string;
+  chapters: number;
+}
+
+export const BIBLE_BOOKS: BibleBook[] = [
+  // Old Testament (39 Books)
+  { id: 'genesis', testament: 'OT', telugu: 'ఆదికాండము', english: 'Genesis', chapters: 50 },
+  { id: 'exodus', testament: 'OT', telugu: 'నిర్గమకాండము', english: 'Exodus', chapters: 40 },
+  { id: 'leviticus', testament: 'OT', telugu: 'లేవీయకాండము', english: 'Leviticus', chapters: 27 },
+  { id: 'numbers', testament: 'OT', telugu: 'సంఖ్యాకాండము', english: 'Numbers', chapters: 36 },
+  { id: 'deuteronomy', testament: 'OT', telugu: 'ద్వితీయోపదేశకాండము', english: 'Deuteronomy', chapters: 34 },
+  { id: 'joshua', testament: 'OT', telugu: 'యెహోషువ', english: 'Joshua', chapters: 24 },
+  { id: 'judges', testament: 'OT', telugu: 'న్యాయాధిపతులు', english: 'Judges', chapters: 21 },
+  { id: 'ruth', testament: 'OT', telugu: 'రూతు', english: 'Ruth', chapters: 4 },
+  { id: '1-samuel', testament: 'OT', telugu: '1 సమూయేలు', english: '1 Samuel', chapters: 31 },
+  { id: '2-samuel', testament: 'OT', telugu: '2 సమూయేలు', english: '2 Samuel', chapters: 24 },
+  { id: '1-kings', testament: 'OT', telugu: '1 రాజులు', english: '1 Kings', chapters: 22 },
+  { id: '2-kings', testament: 'OT', telugu: '2 రాజులు', english: '2 Kings', chapters: 25 },
+  { id: '1-chronicles', testament: 'OT', telugu: '1 దినవృత్తాంతములు', english: '1 Chronicles', chapters: 29 },
+  { id: '2-chronicles', testament: 'OT', telugu: '2 దినవృత్తాంతములు', english: '2 Chronicles', chapters: 36 },
+  { id: 'ezra', testament: 'OT', telugu: 'ఎజ్రా', english: 'Ezra', chapters: 10 },
+  { id: 'nehemiah', testament: 'OT', telugu: 'నెహెమ్యా', english: 'Nehemiah', chapters: 13 },
+  { id: 'esther', testament: 'OT', telugu: 'ఎస్తేరు', english: 'Esther', chapters: 10 },
+  { id: 'job', testament: 'OT', telugu: 'యోబు', english: 'Job', chapters: 42 },
+  { id: 'psalms', testament: 'OT', telugu: 'కీర్తనల గ్రంథము', english: 'Psalms', chapters: 150 },
+  { id: 'proverbs', testament: 'OT', telugu: 'సామెతలు', english: 'Proverbs', chapters: 31 },
+  { id: 'ecclesiastes', testament: 'OT', telugu: 'ప్రసంగి', english: 'Ecclesiastes', chapters: 12 },
+  { id: 'song-of-solomon', testament: 'OT', telugu: 'పరమగీతము', english: 'Song of Solomon', chapters: 8 },
+  { id: 'isaiah', testament: 'OT', telugu: 'యెషయా గ్రంథము', english: 'Isaiah', chapters: 66 },
+  { id: 'jeremiah', testament: 'OT', telugu: 'యిర్మీయా', english: 'Jeremiah', chapters: 52 },
+  { id: 'lamentations', testament: 'OT', telugu: 'విలాపవాక్యములు', english: 'Lamentations', chapters: 5 },
+  { id: 'ezekiel', testament: 'OT', telugu: 'యెహెజ్కేలు', english: 'Ezekiel', chapters: 48 },
+  { id: 'daniel', testament: 'OT', telugu: 'దానియేలు', english: 'Daniel', chapters: 12 },
+  { id: 'hosea', testament: 'OT', telugu: 'హోషేయ', english: 'Hosea', chapters: 14 },
+  { id: 'joel', testament: 'OT', telugu: 'యోవేలు', english: 'Joel', chapters: 3 },
+  { id: 'amos', testament: 'OT', telugu: 'ఆమోసు', english: 'Amos', chapters: 9 },
+  { id: 'obadiah', testament: 'OT', telugu: 'ఓబద్యా', english: 'Obadiah', chapters: 1 },
+  { id: 'jonah', testament: 'OT', telugu: 'యోనా', english: 'Jonah', chapters: 4 },
+  { id: 'micah', testament: 'OT', telugu: 'మీకా', english: 'Micah', chapters: 7 },
+  { id: 'nahum', testament: 'OT', telugu: 'నహూము', english: 'Nahum', chapters: 3 },
+  { id: 'habakkuk', testament: 'OT', telugu: 'హబక్కూకు', english: 'Habakkuk', chapters: 3 },
+  { id: 'zephaniah', testament: 'OT', telugu: 'జెఫన్యా', english: 'Zephaniah', chapters: 3 },
+  { id: 'haggai', testament: 'OT', telugu: 'హగ్గయి', english: 'Haggai', chapters: 2 },
+  { id: 'zechariah', testament: 'OT', telugu: 'జెకర్యా', english: 'Zechariah', chapters: 14 },
+  { id: 'malachi', testament: 'OT', telugu: 'మలాకీ', english: 'Malachi', chapters: 4 },
+
+  // New Testament (27 Books)
+  { id: 'matthew', testament: 'NT', telugu: 'మత్తయి సువార్త', english: 'Matthew', chapters: 28 },
+  { id: 'mark', testament: 'NT', telugu: 'మార్కు సువార్త', english: 'Mark', chapters: 16 },
+  { id: 'luke', testament: 'NT', telugu: 'లూకా సువార్త', english: 'Luke', chapters: 24 },
+  { id: 'john', testament: 'NT', telugu: 'యోహాను సువార్త', english: 'John', chapters: 21 },
+  { id: 'acts', testament: 'NT', telugu: 'అపొస్తలుల కార్యములు', english: 'Acts', chapters: 28 },
+  { id: 'romans', testament: 'NT', telugu: 'రోమీయులకు', english: 'Romans', chapters: 16 },
+  { id: '1-corinthians', testament: 'NT', telugu: '1 కొరింథీయులకు', english: '1 Corinthians', chapters: 16 },
+  { id: '2-corinthians', testament: 'NT', telugu: '2 కొరింథీయులకు', english: '2 Corinthians', chapters: 13 },
+  { id: 'galatians', testament: 'NT', telugu: 'గలతీయులకు', english: 'Galatians', chapters: 6 },
+  { id: 'ephesians', testament: 'NT', telugu: 'ఎఫెసీయులకు', english: 'Ephesians', chapters: 6 },
+  { id: 'philippians', testament: 'NT', telugu: 'ఫిలిప్పీయులకు', english: 'Philippians', chapters: 4 },
+  { id: 'colossians', testament: 'NT', telugu: 'కొలొస్సయులకు', english: 'Colossians', chapters: 4 },
+  { id: '1-thessalonians', testament: 'NT', telugu: '1 థెస్సలొనీకయులకు', english: '1 Thessalonians', chapters: 5 },
+  { id: '2-thessalonians', testament: 'NT', telugu: '2 థెస్సలొనీకయులకు', english: '2 Thessalonians', chapters: 3 },
+  { id: '1-timothy', testament: 'NT', telugu: '1 తిమోతికి', english: '1 Timothy', chapters: 6 },
+  { id: '2-timothy', testament: 'NT', telugu: '2 తిమోతికి', english: '2 Timothy', chapters: 4 },
+  { id: 'titus', testament: 'NT', telugu: 'తీతుకు', english: 'Titus', chapters: 3 },
+  { id: 'philemon', testament: 'NT', telugu: 'ఫిలేమోనుకు', english: 'Philemon', chapters: 1 },
+  { id: 'hebrews', testament: 'NT', telugu: 'హెబ్రీయులకు', english: 'Hebrews', chapters: 13 },
+  { id: 'james', testament: 'NT', telugu: 'యాకోబు', english: 'James', chapters: 5 },
+  { id: '1-peter', testament: 'NT', telugu: '1 పేతురు', english: '1 Peter', chapters: 5 },
+  { id: '2-peter', testament: 'NT', telugu: '2 పేతురు', english: '2 Peter', chapters: 3 },
+  { id: '1-john', testament: 'NT', telugu: '1 యోహాను', english: '1 John', chapters: 5 },
+  { id: '2-john', testament: 'NT', telugu: '2 యోహాను', english: '2 John', chapters: 1 },
+  { id: '3-john', testament: 'NT', telugu: '3 యోహాను', english: '3 John', chapters: 1 },
+  { id: 'jude', testament: 'NT', telugu: 'యూదా', english: 'Jude', chapters: 1 },
+  { id: 'revelation', testament: 'NT', telugu: 'ప్రకటన గ్రంథము', english: 'Revelation', chapters: 22 },
+];
